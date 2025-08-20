@@ -1,0 +1,70 @@
+
+
+
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+
+.form-control, .form-select {
+    border: 1px solid #6c5ce7;
+    border-radius: 6px;
+}
+
+.section-bg {
+    background-color: #f0f8ff;
+}
+.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+}
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.pb-3 {
+    padding-bottom: 1rem !important;
+    letter-spacing: normal;
+}
+.pt-4 {
+    padding-top: 1.5rem !important;
+}
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+user agent stylesheet
+footer {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
